@@ -3,20 +3,40 @@ venv/
 .venv/
 .env/
 
+# Environment variables
+.env
+
 # Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
+*.egg-info/
+dist/
+build/
 
 # Logs
 *.log
+logs/
 
 # Reference audio (user data)
 backend/reference_audio/
+/tmp/tts_references/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
 
 # IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*~

@@ -1,5 +1,29 @@
+# Core FastAPI and Server
 fastapi==0.104.1
 uvicorn[standard]==0.24.0
-httpx==0.25.2
-websockets==12.0
 python-multipart==0.0.6
+
+# HTTP Client
+httpx==0.25.2
+h2==4.1.0  # HTTP/2 support for httpx
+
+# WebSocket
+websockets==12.0
+
+# Configuration and Validation
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# Retry Logic
+tenacity==8.2.3
+
+# Rate Limiting
+slowapi==0.1.9
+
+# Gradio Client (for F5-TTS)
+gradio-client==0.7.0
+
+# Testing (optional, for development)
+pytest==7.4.3
+pytest-asyncio==0.21.1
